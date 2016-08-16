@@ -1,4 +1,4 @@
-### Battleships
+# Battleships
 
 ***
 ## Game Screens
