@@ -1,5 +1,5 @@
-Mechanics
+# Mechanics #
 
-Rules
+# Rules #
 
-Example of a Round
+# Example of a Round #
