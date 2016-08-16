@@ -2,7 +2,6 @@
 
 ** :boom:  OVERVIEW OF BATTLESHIP :boom: **
 *Battleship is a guessing game for two players*
-* Platform Nintendo Entertainment System Sega Game Gear Phillips CD-i*
 
 ** Visual Style**
 
