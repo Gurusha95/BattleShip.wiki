@@ -2,7 +2,7 @@
 
 ***
 ## Game Screens
-
+![](starting.jpg)
 
 ***
 ## Flow
