@@ -9,7 +9,7 @@ This is the wiki for the game BattleShips. It will detail various aspects of the
 
 ## Team
 **Benjamin Grant**
-_s100498278_
+**_s100498278_**
 
 **Simon Dunkley _s1628623_**
 
