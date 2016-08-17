@@ -1,5 +1,5 @@
 # Battleships
-
+![](images.jpg)
 ** :boom:  OVERVIEW OF BATTLESHIP :boom: **
 *Battleship is a guessing game for two players*
 
