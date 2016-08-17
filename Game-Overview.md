@@ -11,7 +11,7 @@
 
 
 
-
+![](https://github.com/Gurusha95/BattleShip/blob/master/images.jpg)
 https://github.com/Gurusha95/BattleShip/blob/master/images.jpg
 
 Battleship is a PC game based on the board game of the same name.The game is played on four grids, two for each player.On one grid the player arranges ships and records the shots by the opponent. On the other grid the player records their own shots. The game has eight levels with five battles each. So, the player must win 40 battles to clear the game. After winning a battle, a password will be provided. New weapons are added each level.
