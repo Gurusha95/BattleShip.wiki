@@ -88,19 +88,21 @@
 ### Animation Frames
 * explosion.png
 * splash.png
-* SwinGameAni.jpg
-* SwinGameAni.png
+* SwinGameAni.jpg and SwinGameAni.png
 
 ## Sound Assets
-* error.wav
+### In-Game Sounds
 * hit.wav
-* horrordrone.mp3
-* lose.wav
-* sink.wav
-* SwinGameStart.ogg
-* SwinGameStart.wav
 * watershot.wav
+* sink.wav
+* horrordrone.mp3
+### Victory and Loss Sounds
+* lose.wav
 * winner.wav
+### Menu and SplashScreen
+* error.wav
+* SwinGameStart.ogg and SwinGameStart.wav
+
 
 ## Other
 * highscores.txt
