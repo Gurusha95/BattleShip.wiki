@@ -3,7 +3,41 @@
 ***
 
 ## Code Assets
-* 
+### Controllers
+* DeploymentController
+* DiscoveryController
+* EndingGameController
+* GameController
+* HighScoreController
+* MenuController
+
+### Other
+* GameLogic
+* GameResource
+* GameState
+* UtilityFunctions
+
+### Model
+#### Artificial Intelligence
+* AIHardPlayer
+* AIMediumPlayer
+* AIOptions
+* AIPlayer
+
+#### Other
+* AttackResult
+* BattleShipsGame
+* Direction
+* ISeaGrid
+* Player
+* ResultOfAttack
+* SeaGrid
+* SeaGridAdapter
+* Ship
+* ShipName
+* Tile
+* TileView
+
 
 # Resources
 ## animations
