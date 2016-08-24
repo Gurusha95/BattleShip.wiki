@@ -91,14 +91,17 @@
 * SwinGameAni.jpg and SwinGameAni.png
 
 ## Sound Assets
+
 ### In-Game Sounds
 * hit.wav
 * watershot.wav
 * sink.wav
 * horrordrone.mp3
+
 ### Victory and Loss Sounds
 * lose.wav
 * winner.wav
+
 ### Menu and SplashScreen
 * error.wav
 * SwinGameStart.ogg and SwinGameStart.wav
