@@ -123,3 +123,16 @@
 
 ## Other
 * highscores.txt
+
+
+# Unused Files
+* error.wav
+* SwinGameAni.jpg and SwinGameAni.png
+* FileDialog_Active.png
+* FileDialog_Background.png
+* FileDialog_Inactive.png
+* fdFile.png
+* fdFolder.png
+* FileDialog_Scroll.png
+* FileDialog_ScrollSmall.png
+* mavern_pro_regular
