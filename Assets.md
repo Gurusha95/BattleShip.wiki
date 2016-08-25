@@ -49,7 +49,9 @@
 * arial
 * cour
 * ffaccess
-* mavern_pro_regular
+* mavern_pro_regular (unused)
+***
+
 
 ## Image Assets
 ### Ships
@@ -71,19 +73,26 @@
 * deploy_dir_button_vert.png
 * deploy_play_button.png
 * deploy_randomize_button.png
-* fdFile.png
-* fdFolder.png
-* FileDialog_Scroll.png
-* FileDialog_ScrollSmall.png
+* fdFile.png (unused)
+***
+* fdFolder.png (unused)
+***
+* FileDialog_Scroll.png (unused)
+***
+* FileDialog_ScrollSmall.png (unused)
+***
 * loader_empty.png
 * loader_full.png
 
 #### Backgrounds and Screens
 * deploy.jpg
 * discover.jpg
-* FileDialog_Active.png
-* FileDialog_Background.png
-* FileDialog_Inactive.png
+* FileDialog_Active.png (unused)
+***
+* FileDialog_Background.png (unused)
+***
+* FileDialog_Inactive.png (unused)
+***
 * main_page.jpg
 * SplashBack.png
 * Swinburne.jpg
@@ -91,7 +100,8 @@
 ### Animation Frames
 * explosion.png
 * splash.png
-* SwinGameAni.jpg and SwinGameAni.png
+* SwinGameAni.jpg and SwinGameAni.png (unused)
+***
 
 ## Sound Assets
 
@@ -106,7 +116,8 @@
 * winner.wav
 
 ### Menu and SplashScreen
-* error.wav
+* error.wav (unused)
+***
 * SwinGameStart.ogg and SwinGameStart.wav
 
 
