@@ -40,7 +40,7 @@
 
 
 # Resources
-## animations
+## Animations
 * splash - when a player misses a ship
 * explosion - when a player hits a ship
 * splash screen introduction to game
@@ -65,22 +65,25 @@
 * ship_deploy_vert_5.png
 
 ### User Interface and HUD
-* deploy.jpg
+#### Buttons and Sliders
 * deploy_button_hl.png
 * deploy_dir_button_horiz.png
 * deploy_dir_button_vert.png
 * deploy_play_button.png
 * deploy_randomize_button.png
-* discover.jpg
 * fdFile.png
 * fdFolder.png
-* FileDialog_Active.png
-* FileDialog_Background.png
-* FileDialog_Inactive.png
 * FileDialog_Scroll.png
 * FileDialog_ScrollSmall.png
 * loader_empty.png
 * loader_full.png
+
+#### Backgrounds and Screens
+* deploy.jpg
+* discover.jpg
+* FileDialog_Active.png
+* FileDialog_Background.png
+* FileDialog_Inactive.png
 * main_page.jpg
 * SplashBack.png
 * Swinburne.jpg
