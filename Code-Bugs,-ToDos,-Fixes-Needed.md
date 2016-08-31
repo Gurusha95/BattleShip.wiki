@@ -8,6 +8,9 @@
 2. "Winner!" text not displaying when user wins
 3. High scores not shown when user loses
 
+difficulty
+scores not saving
+
 ### ToDos
 1. Fix y axis placement
 2. Add text when user wins (a loss works)
