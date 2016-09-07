@@ -1,103 +1,103 @@
 # What parts of the code are documented? #
 ## SRC folder ##
 - DeploymentController.cs
-Fully Commented
+1 Fully Commented
 
 - DiscoveryController.cs
-Fully Commented
+1 Fully Commented
 
 - EndingGameController.cs
-Fully Commented
+1 Fully Commented
 
 - GameController.cs
-Constructor Missing Summary
-PlayerHitSequence Missing Summary
-PlayerMissSequence Missing Summary
+1 Constructor Missing Summary
+2 PlayerHitSequence Missing Summary
+3 PlayerMissSequence Missing Summary
 
 - GameLogic.cs
-Fully Commented
+1 Fully Commented
 
 - GameResources.cs
-LoadFonts Missing Summary
-LoadImages Missing Summary
-LoadSounds Missing Summary
-LoadMusic Missing Summary
-ShowLoadingScreen Missing Summary
-PlaySwinGameIntro Missing Summary
-ShowMessage Missing Summary
-EndLoadingScreen Missing Summary
-FreeResources Missing Summary
+1 LoadFonts Missing Summary
+2 LoadImages Missing Summary
+3 LoadSounds Missing Summary
+4 LoadMusic Missing Summary
+5 ShowLoadingScreen Missing Summary
+6 PlaySwinGameIntro Missing Summary
+7 ShowMessage Missing Summary
+8 EndLoadingScreen Missing Summary
+9 FreeResources Missing Summary
 
 - GameState.cs
-Fully Commented
+1 Fully Commented
 
 - HighScoreController.cs
-Fully Commented
+1 Fully Commented
 
 - MenuController.cs
-Fully Commented
+1 Fully Commented
 
 - UtilityFunctions.cs
-AddExplosion Missing Summary
-AddSplash Missing Summary
-AddAnimation Missing Summary
-UpdateAnimations Missing Summary
-DrawAnimations Missing Summary
-DrawAnimationSequence Missing Summary
+1 AddExplosion Missing Summary
+2 AddSplash Missing Summary
+3 AddAnimation Missing Summary
+4 UpdateAnimations Missing Summary
+5 DrawAnimations Missing Summary
+6 DrawAnimationSequence Missing Summary
 
 ## Model folder ##
 - AIHardPlayer.cs
-Fully Commented
+1 Fully Commented
 
 - AIMediumPlayer.cs
-Fully Commented
+1 Fully Commented
 
 - AIOptions.cs
-Fully Commented
+1 Fully Commented
 
 - AIPlayer.cs
-Fully Commented
+1 Fully Commented
 
 - AttackResult.cs
-Fully Commented
+1 Fully Commented
 
 - BattleshipGame.cs
-Fully Commented
+1 Fully Commented
 
 - Direction.cs
-Fully Commented
+1 Fully Commented
 
 - ISeaGrid.cs
-Fully Commented
+1 Fully Commented
 
 - Player.cs
-Constructor Missing Summary
-bool IsDestroyed Missing Summary
-int Hits Missing Summary
-property Score Missing Summary
-RandomizeDeployment Missing Summary
+1 Constructor Missing Summary
+2 bool IsDestroyed Missing Summary
+3 int Hits Missing Summary
+4 property Score Missing Summary
+5 RandomizeDeployment Missing Summary
 
 - ResultOfAttack.cs
-Fully Commented
+1 Fully Commented
 
 - SeaGrid.cs
-Fully Commented
+1 Fully Commented
 
 - SeaGridAdapter.cs
-Fully Commented
+1 Fully Commented
 
 - Ship.cs
-Column Missing Summary
-Direction Missing Summary
-Ship Missing Summary
-Hit Missing Summary
-IsDestroyed Missing Summary
+1 Column Missing Summary
+2 Direction Missing Summary
+3 Ship Missing Summary
+4 Hit Missing Summary
+5 IsDestroyed Missing Summary
 
 - ShipName.cs
-Fully Commented
+1 Fully Commented
 
 - Tile.cs
-Fully Commented
+1 Fully Commented
 
 - TileView.cs
-Fully Commented
+1 Fully Commented
