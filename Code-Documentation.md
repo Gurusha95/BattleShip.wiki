@@ -1,23 +1,23 @@
 # What parts of the code are documented? #
 ## SRC folder ##
--DeploymentController.cs
+- DeploymentController.cs
 Fully Commented
 
--DiscoveryController.cs
+- DiscoveryController.cs
 Fully Commented
 
--EndingGameController.cs
+- EndingGameController.cs
 Fully Commented
 
--GameController.cs
+- GameController.cs
 Constructor Missing Summary
 PlayerHitSequence Missing Summary
 PlayerMissSequence Missing Summary
 
--GameLogic.cs
+- GameLogic.cs
 Fully Commented
 
--GameResources.cs
+- GameResources.cs
 LoadFonts Missing Summary
 LoadImages Missing Summary
 LoadSounds Missing Summary
@@ -28,16 +28,16 @@ ShowMessage Missing Summary
 EndLoadingScreen Missing Summary
 FreeResources Missing Summary
 
--GameState.cs
+- GameState.cs
 Fully Commented
 
--HighScoreController.cs
+- HighScoreController.cs
 Fully Commented
 
--MenuController.cs
+- MenuController.cs
 Fully Commented
 
--UtilityFunctions.cs
+- UtilityFunctions.cs
 AddExplosion Missing Summary
 AddSplash Missing Summary
 AddAnimation Missing Summary
@@ -46,58 +46,58 @@ DrawAnimations Missing Summary
 DrawAnimationSequence Missing Summary
 
 ## Model folder ##
--AIHardPlayer.cs
+- AIHardPlayer.cs
 Fully Commented
 
--AIMediumPlayer.cs
+- AIMediumPlayer.cs
 Fully Commented
 
--AIOptions.cs
+- AIOptions.cs
 Fully Commented
 
--AIPlayer.cs
+- AIPlayer.cs
 Fully Commented
 
--AttackResult.cs
+- AttackResult.cs
 Fully Commented
 
--BattleshipGame.cs
+- BattleshipGame.cs
 Fully Commented
 
--Direction.cs
+- Direction.cs
 Fully Commented
 
--ISeaGrid.cs
+- ISeaGrid.cs
 Fully Commented
 
--Player.cs
+- Player.cs
 Constructor Missing Summary
 bool IsDestroyed Missing Summary
 int Hits Missing Summary
 property Score Missing Summary
 RandomizeDeployment Missing Summary
 
--ResultOfAttack.cs
+- ResultOfAttack.cs
 Fully Commented
 
--SeaGrid.cs
+- SeaGrid.cs
 Fully Commented
 
--SeaGridAdapter.cs
+- SeaGridAdapter.cs
 Fully Commented
 
--Ship.cs
+- Ship.cs
 Column Missing Summary
 Direction Missing Summary
 Ship Missing Summary
 Hit Missing Summary
 IsDestroyed Missing Summary
 
--ShipName.cs
+- ShipName.cs
 Fully Commented
 
--Tile.cs
+- Tile.cs
 Fully Commented
 
--TileView.cs
+- TileView.cs
 Fully Commented
